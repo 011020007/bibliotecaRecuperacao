@@ -1,0 +1,132 @@
+:root {
+  --bg: #061126;
+  --card: rgba(255, 255, 255, 0.05);
+  --border: rgba(59, 176, 255, 0.3);
+  --text: #e6f0ff;
+  --accent: #3bb0ff;
+  --accent-2: #6c8cff;
+  --radius: 16px;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Poppins", system-ui, sans-serif;
+  background-color: #061126;
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Logo */
+.logo {
+  width: 320px;
+  height: auto;
+  margin-bottom: 15px;
+  margin-top: -50px;
+}
+
+/* Título */
+h2 {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 25px;
+  margin-top: -25px;
+  text-shadow: 0 0 15px rgba(59, 176, 255, 0.4);
+}
+
+/* Card */
+.form-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 35px 30px;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  box-shadow: 0 0 20px rgba(59, 176, 255, 0.4),
+    inset 0 0 10px rgba(59, 176, 255, 0.2);
+  backdrop-filter: blur(12px);
+  transition: 0.4s ease;
+}
+
+.form-card:hover {
+  box-shadow: 0 0 30px rgba(108, 140, 255, 0.6),
+    inset 0 0 12px rgba(59, 176, 255, 0.3);
+}
+
+/* Labels */
+label {
+  display: block;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #a8c7ff;
+  margin-bottom: 6px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text);
+  font-size: 1rem;
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 10px rgba(108, 140, 255, 0.4);
+  outline: none;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(108, 140, 255, 0.4);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(108, 140, 255, 0.6);
+  filter: brightness(1.08);
+}
+
+/* Mensagem */
+#mensagem {
+  margin-top: 15px;
+  font-weight: 500;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
